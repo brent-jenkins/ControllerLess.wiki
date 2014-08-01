@@ -10,4 +10,13 @@ To enable ControllerLess configuration, you will need to add a configuration sec
 
 ### Custom routes
 
-The ControllerLess plug-in allows you to configure specific routing overrides. For example, if you want to route all requests to ~/MyAccount/Details to the ShowAccount action of the BankingController you can configure ControllerLess to handle this.
+The ControllerLess plug-in allows you to configure specific routing overrides. For example, if you want to route all requests to ~/MyAccount/Details to the ShowAccount action of the Banking view controller you can configure ControllerLess to handle this.
+
+```XML
+<controllerLessSettings>
+  <routes>
+    <clear />
+    <add url="/MyAccount/Details" controller="Banking" action="ShowAccount "/>
+  </routes>
+</controllerLessSettings>  
+```
