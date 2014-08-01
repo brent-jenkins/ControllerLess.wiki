@@ -13,3 +13,22 @@ Simply set the defaultController (and optionally the defaultAction - the built-i
   </routes>
 </controllerLessSettings>
 ```
+
+### Creating your own ControlelerLess view controller
+
+```C#
+public class ControllerLessController : Controller
+{
+    public ActionResult Index()
+    {
+        var action = RouteData.Values["x-action"].ToString();
+        RouteData.Values["action"] = action;
+        if (RouteData.Values["area"] != null)
+        {
+            RouteData.DataTokens["area"] = RouteData.Values["area"].ToString();
+        }
+
+        return View(action);
+    }
+}
+```
