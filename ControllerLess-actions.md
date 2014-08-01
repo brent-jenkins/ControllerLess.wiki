@@ -1,6 +1,6 @@
 ### What is a ControllerLess action?
 
-In the scope of what we're talking about here, a ControllerLess action means a request to an existing controller for an action that doesn't exist.
+In the scope of what we're describing here, a ControllerLess action means a request to an existing controller for an action that doesn't exist.
 
 ### Example
 
