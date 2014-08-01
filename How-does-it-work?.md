@@ -23,7 +23,7 @@ So this is where things get interesting. What if we take this process and extend
   * We swap the requested controller for our default controller.
   * Create an instance (using the controller factory) of the default controller.
   * Use the default controller to execute the request (process the action).
-    * In the default controller, we look take the RouteData values for "x-action" and "controller" to return the originally requested view.
+    * In the default controller, we look-up the RouteData values for "x-action" and "controller" to return the originally requested view.
 * When finished, release the controller.
 
 This means that where you have a controller and an action, everything works just as it did before. 
