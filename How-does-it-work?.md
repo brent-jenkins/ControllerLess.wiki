@@ -18,11 +18,12 @@ So this is where things get interesting. What if we take this process and extend
 * Create an instance (using the controller factory) of the appropriate controller. The controller required is defined by the request.
 * If the controller has been created (i.e. it exists), use the controller to execute the request (process the action).
 * If the controller doesn't exist then ~~an exception will be thrown here~~ we catch the exception.
-  * We copy the original "action" data from RouteData and store it back in as "x-action".
+  * We copy the original "action" data from RouteData and store it back into the RouteData as "x-action".
   * We change the "action" data to be our default action (e.g. Index).
   * We swap the requested controller for our default controller.
   * Create an instance (using the controller factory) of the default controller.
   * Use the default controller to execute the request (process the action).
+    * In the default controller, we look take the RouteData values for "x-action" and "controller" to return the originally requested view.
 * When finished, release the controller.
 
 [Next Page: ControllerLess views](ControllerLess views)
