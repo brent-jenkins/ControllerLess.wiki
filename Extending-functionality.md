@@ -14,7 +14,7 @@ Simply set the defaultController (and optionally the defaultAction - the built-i
 </controllerLessSettings>
 ```
 
-### Creating your own ControlelerLess view controller
+### Creating your own ControllerLess view controller
 
 The built-in generic view controller code is shown below. 
 
