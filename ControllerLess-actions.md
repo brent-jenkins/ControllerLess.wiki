@@ -27,4 +27,8 @@ public class HomeController : Controller
 }
 ```
 
+The request for ~/Home/About will be re-routed through the default view controller instead of through HomeController.
+
+> In this example, you could even remove the Index() method or even delete the entire HomeController.cs file as there is no logic contained in its methods.
+
 [Next Page: Configuring routes](Configuring routes)
