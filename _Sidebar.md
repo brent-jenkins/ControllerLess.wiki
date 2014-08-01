@@ -1,0 +1,1 @@
+[ControllerLess views](wiki/ControllerLess-views)
