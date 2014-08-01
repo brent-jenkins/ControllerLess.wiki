@@ -28,6 +28,6 @@ So this is where things get interesting. What if we take this process and extend
 
 This means that where you have a controller and an action, everything works just as it did before. 
 
-When you don't want to add a controller or action, the request gets re-routed to the default controller and action instead.
+Crucially, when you don't want to add a controller or action the request gets re-routed to the default controller and action instead.
 
 [Next Page: ControllerLess views](ControllerLess views)
