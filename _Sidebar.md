@@ -1,4 +1,4 @@
-[1) Home](wiki/)
+[1) Home](wiki)
 
 [2) Introduction](wiki/Introduction)
 
