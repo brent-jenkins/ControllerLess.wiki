@@ -33,3 +33,5 @@ If you are using ASP.NET MVC areas, you can configure routing overrides here as 
   </routes>
 </controllerLessSettings>  
 ```
+
+[Next Page: Extending functionality](Extending functionality)
