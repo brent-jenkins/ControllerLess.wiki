@@ -13,3 +13,5 @@ So how can we get around this? Wouldn't it be great if we could just have a sing
 ![](http://www.codeproject.com/KB/aspnet/777063/MVC_-_ControllerLess.png)
 
 The good news is that it's easy with the ControllerLess plug-in! And if you need a controller for a specific view or action, you can still add it and it will work as expected.
+
+[Next Page: Installation](Installation)
