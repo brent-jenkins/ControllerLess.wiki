@@ -1,4 +1,4 @@
-## Configuring the default route handler
+## Route handling
 
 ```C#
 using Anterec.ControllerLess.Mvc;
@@ -19,7 +19,7 @@ public class RouteConfig
 }
 ```
 
-## Configuring the default route handler for MVC areas
+## Support for areas
 
 ```C#
 using System.Web.Routing;
