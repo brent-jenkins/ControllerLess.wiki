@@ -1,3 +1,5 @@
+== TOC
+
 1. [[Home]]
 2. [[Introduction]]
 3. [[Installation]]
