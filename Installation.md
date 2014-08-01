@@ -1,8 +1,8 @@
 ### Installing
 
-The easiest way to install ControllerLess is by using NuGet to download and install the package from [https://www.nuget.org/packages/ControllerLess].
+The easiest way to install ControllerLess is by using NuGet to download and install the package from https://www.nuget.org/packages/ControllerLess.
 
-Alternatively, you can manually download the latest release directly from Github at [https://github.com/brentj73/ControllerLess/releases].
+Alternatively, you can manually download the latest release directly from Github at https://github.com/brentj73/ControllerLess/releases.
 
 ### Route handling
 
