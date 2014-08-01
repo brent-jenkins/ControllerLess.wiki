@@ -1,5 +1,7 @@
 ### Route handling
 
+Once you have the Anterec.ControllerLess.dll referenced in your ASP.NET MVC project, all you need to do is modify your route configuration to set the default route handler.
+
 ```C#
 using Anterec.ControllerLess.Mvc;
 
