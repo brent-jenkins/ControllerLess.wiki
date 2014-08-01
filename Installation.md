@@ -2,7 +2,7 @@
 
 The easiest way to install the ControllerLess plug-in is by using NuGet to download and install the package from https://www.nuget.org/packages/ControllerLess.
 
-Alternatively, you can manually download the latest release directly from Github at https://github.com/brentj73/ControllerLess/releases then add a reference to the Anterec.ControllerLess.dll library from Visual Studio.
+Alternatively, you can manually download the latest release directly from Github at https://github.com/brentj73/ControllerLess/releases then add a reference in your ASP.NET MVC project to the Anterec.ControllerLess.dll library from Visual Studio.
 
 ### Configuration
 
