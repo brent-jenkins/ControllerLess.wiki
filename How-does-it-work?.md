@@ -17,7 +17,7 @@ So this is where things get interesting. What if we take this process and extend
 * Get the current controller factory
 * Create an instance (using the controller factory) of the appropriate controller. The controller required is defined by the request.
 * If the controller has been created (i.e. it exists), use the controller to execute the request (process the action).
-* If the controller doesn't exist then ~~an exception will be thrown here~~ we catch the exception.
+* If the controller doesn't exist then ~~an exception will be thrown here~~ <mark>we catch the exception</mark>.
 * When finished, release the controller.
 
 
