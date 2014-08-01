@@ -6,8 +6,8 @@ For example, if you want to route all requests to ~/MyAccount/Details to the Sho
 
 ### Adding a config section
 
-'''XML
+```XML
 <configSections>
   <section name="controllerLessSettings" type="Anterec.ControllerLess.Configuration.RouteConfiguration, Anterec.ControllerLess"/>
 </configSections>
-'''
+```
