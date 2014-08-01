@@ -1,4 +1,4 @@
-## Route handling
+### Route handling
 
 ```C#
 using Anterec.ControllerLess.Mvc;
@@ -19,7 +19,7 @@ public class RouteConfig
 }
 ```
 
-## Support for areas
+### Support for areas
 
 ```C#
 using System.Web.Routing;
