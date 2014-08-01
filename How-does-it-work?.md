@@ -12,7 +12,7 @@ In a standard, out-of-the-box ASP.NET MVC application, the default route handler
 
 ### Extending the default process
 
-So now that we understand the basics of how a request is mapped to a controller, what if we take this process and extend it just a little?
+So now that we understand the basics of how a request is routed through to a controller, what if we take this process and extend it just a little?
 
 * Get the current controller factory
 * Create an instance (using the controller factory) of the appropriate controller. The controller required is defined by the request.
