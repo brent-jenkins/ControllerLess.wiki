@@ -2,7 +2,7 @@
 
 Using the default ASP.NET MVC functionality means that regardless of whether you actually need server-side code for rendering each view, you must have a corresponding controller.
 
-In many cases these controllers have a single action (e.g. Index) which simply returns the view.  This has the potential to break DRY principles (http://en.wikipedia.org/wiki/Don%27t_repeat_yourself) and adds to the maintenance cost ASP.NET MVC applications.
+In many cases these controllers have a single action (e.g. Index) which simply returns the view.  This has the potential to break [DRY principles](http://en.wikipedia.org/wiki/Don%27t_repeat_yourself) and adds to the maintenance cost ASP.NET MVC applications.
 
 So how can we get around this? Wouldn't it be great if we could just have a single re-usable controller with a single action instead of creating multiple copies of the same code? The good news is that it's easy with the ControllerLess plug-in!
 
