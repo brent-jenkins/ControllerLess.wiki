@@ -1,9 +1,9 @@
-[Introduction](wiki)
+[1) Introduction](wiki)
 
-[Installation](wiki/Installation)
+[2) Installation](wiki/Installation)
 
-[ControllerLess views](wiki/ControllerLess-views)
+[3) ControllerLess views](wiki/ControllerLess-views)
 
-[ControllerLess actions](wiki/ControllerLess-actions)
+[4) ControllerLess actions](wiki/ControllerLess-actions)
 
-[Configuring routes](wiki/Configuring-routes)
+[5) Configuring routes](wiki/Configuring-routes)
