@@ -23,7 +23,7 @@ The ControllerLess plug-in allows you to configure specific routing overrides. F
 
 If you are using ASP.NET MVC areas, you can configure routing overrides here as well.
 
-**Important:** The "area" attribute must be specified to configure the route for the area correctly.
+> **Important:** The "area" attribute must be specified to configure the route for the area correctly.
 
 ```XML
 <controllerLessSettings>
