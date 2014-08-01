@@ -4,10 +4,16 @@ In the scope of what we're talking about here, a ControllerLess action means a r
 
 ### Example
 
+For the following example, the project structure contains the following files and folders:
+
+* Controllers
+  * HomeController.cs
 * Views
   * Home
     * Index.chstml
     * About.cshtml
+
+The HomeController.cs file contains the following C# class:
 
 ```C#
 public class HomeController : Controller
