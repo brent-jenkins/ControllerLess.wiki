@@ -1,6 +1,6 @@
-[1) Home](wiki)
+[1) Home]()
 
-[2) Introduction]
+[2) Introduction](wiki/Introduction)
 
 [3) Installation](wiki/Installation)
 
