@@ -1,14 +1,12 @@
 ### Installing
 
-The easiest way to install ControllerLess is by using NuGet to download and install the package from https://www.nuget.org/packages/ControllerLess.
+The easiest way to install the ControllerLess plug-in is by using NuGet to download and install the package from https://www.nuget.org/packages/ControllerLess.
 
 Alternatively, you can manually download the latest release directly from Github at https://github.com/brentj73/ControllerLess/releases.
 
 ### Configuration
 
-#### Route handling (required)
-
-Once you have the Anterec.ControllerLess.dll referenced in your ASP.NET MVC project, all you need to do is modify your route configuration to set the default route handler.
+Once you have the Anterec.ControllerLess.dll library referenced in your ASP.NET MVC project, all you need to do is modify your route configuration to set the default route handler.
 
 ```C#
 using Anterec.ControllerLess.Mvc;
