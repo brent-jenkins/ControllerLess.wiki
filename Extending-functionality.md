@@ -38,3 +38,7 @@ public class ControllerLessController : Controller
     }
 }
 ```
+
+As a developer, you can either inherit from the ControllerLessController class in your own view controller(s), or you can write completely new functionality based upon your own requirement.
+
+However you may need to include some or all of the code above to ensure that the correct view is returned from the action being called.
