@@ -4,7 +4,9 @@ The easiest way to install ControllerLess is by using NuGet to download and inst
 
 Alternatively, you can manually download the latest release directly from Github at https://github.com/brentj73/ControllerLess/releases.
 
-### Route handling
+### Configuration
+
+#### Route handling
 
 Once you have the Anterec.ControllerLess.dll referenced in your ASP.NET MVC project, all you need to do is modify your route configuration to set the default route handler.
 
@@ -27,7 +29,7 @@ public class RouteConfig
 }
 ```
 
-### Support for areas
+#### Support for areas
 
 To enable support for MVC areas, you just need to configure the default route handler for each area that you want to support.
 
