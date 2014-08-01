@@ -6,6 +6,6 @@
 
 4) [[ControllerLess views]]
 
-[5) ControllerLess actions](wiki/ControllerLess-actions)
+5) [[ControllerLess actions]]
 
-[6) Configuring routes](wiki/Configuring-routes)
+6) [[Configuring routes]]
