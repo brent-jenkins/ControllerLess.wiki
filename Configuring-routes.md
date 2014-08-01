@@ -20,3 +20,14 @@ The ControllerLess plug-in allows you to configure specific routing overrides. F
   </routes>
 </controllerLessSettings>  
 ```
+
+If you are using ASP.NET MVC areas, you can configure routing overrides here as well.
+
+```XML
+<controllerLessSettings>
+  <routes>
+    <clear />
+    <add url="/MyArea/Settings/General" area="MyArea" controller="Profile" action="ChangeSettings "/>
+  </routes>
+</controllerLessSettings>  
+```
