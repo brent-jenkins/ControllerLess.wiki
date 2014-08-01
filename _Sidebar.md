@@ -1,4 +1,4 @@
-[1) Introduction](wiki)
+[1) Introduction](wiki/home)
 
 [2) Installation](wiki/Installation)
 
