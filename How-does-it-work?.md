@@ -12,4 +12,13 @@ In a standard, out-of-the-box ASP.NET MVC application, the default route handler
 
 ### Extending the default process
 
+So this is where things get interesting. What if we take this process and extend it just a little?
+
+* Get the current controller factory
+* Create an instance (using the controller factory) of the appropriate controller. The controller required is defined by the request.
+* If the controller has been created (i.e. it exists), use the controller to execute the request (process the action).
+* If the controller doesn't exist then ~~an exception will be thrown here~~ we catch the exception.
+* When finished, release the controller.
+
+
 [Next Page: ControllerLess views](ControllerLess views)
