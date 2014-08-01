@@ -1,1 +1,1 @@
-ControllerLess is Copyright :copyright: 2014 [Brent Jenkins](brentj73) and other contributors under the MIT license.
+ControllerLess is Copyright :copyright: 2014 [Brent Jenkins](https://github.com/brentj73) and other contributors under the [MIT license](https://github.com/brentj73/ControllerLess/blob/master/LICENSE).
