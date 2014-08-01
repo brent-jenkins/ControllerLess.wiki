@@ -1,6 +1,6 @@
 ### ControllerLess plug-in for ASP.NET MVC
 
-Using the default ASP.NET MVC functionality means that regardless of whether you actually need server-side code for rendering each view, you must have a corresponding controller.
+Microsoft ASP.NET MVC is arguably one of the most flexible frameworks for building modern web applications. However, using the default ASP.NET MVC functionality means that regardless of whether you really need server-side code for rendering each view, you must have a corresponding controller and action.
 
 ![](http://www.codeproject.com/KB/aspnet/777063/MVC_-_Standard.png)
 
