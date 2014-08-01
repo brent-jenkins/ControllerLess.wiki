@@ -4,7 +4,7 @@
 
 3) [[Installation]]
 
-4) [[ControllerLess-views]]
+4) [[ControllerLess views]]
 
 [5) ControllerLess actions](wiki/ControllerLess-actions)
 
