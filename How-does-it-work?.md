@@ -26,4 +26,6 @@ So this is where things get interesting. What if we take this process and extend
     * In the default controller, we look take the RouteData values for "x-action" and "controller" to return the originally requested view.
 * When finished, release the controller.
 
+This means that where you have a controller and an action, everything works just as it did before. And when you don't want to add a controller or action, the request gets re-routed to the default controller and action instead.
+
 [Next Page: ControllerLess views](ControllerLess views)
