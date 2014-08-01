@@ -23,7 +23,7 @@ public class RouteConfig
 
 To enable support for MVC areas, you just need to configure the default route handler for each area that you want to support.
 
-**Note that the area attribute must be specified in the RouteValueDictionary used to configure the route for the area.**
+**The area attribute must be specified in the RouteValueDictionary used to configure the route for the area.**
 
 ```C#
 using System.Web.Routing;
