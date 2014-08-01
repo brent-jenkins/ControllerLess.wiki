@@ -1,6 +1,6 @@
 ### The default ASP.NET MVC request process
 
-**Important:** We're only interested in the request handling, specifically looking at the ProcessRequest method of the default HttpHandler object. Any other areas are not covered here.
+**Important:** We're only interested in the request handling and are specifically looking at the ProcessRequest method of the default HttpHandler object. Any other areas are not covered here.
 
 In a standard, out-of-the-box ASP.NET MVC application, the default route handler is already configured to handle all HTTP requests. An overview of what happens here is as follows:
 
@@ -26,6 +26,8 @@ So this is where things get interesting. What if we take this process and extend
     * In the default controller, we look take the RouteData values for "x-action" and "controller" to return the originally requested view.
 * When finished, release the controller.
 
-This means that where you have a controller and an action, everything works just as it did before. And when you don't want to add a controller or action, the request gets re-routed to the default controller and action instead.
+This means that where you have a controller and an action, everything works just as it did before. 
+
+When you don't want to add a controller or action, the request gets re-routed to the default controller and action instead.
 
 [Next Page: ControllerLess views](ControllerLess views)
