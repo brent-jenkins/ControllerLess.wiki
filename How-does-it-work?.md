@@ -1,6 +1,14 @@
 ### The default ASP.NET MVC request process
 
-**Important:** We're only interested in the request handling, specifically the ProcessRequest method of the default HttpHandler object.
+**Important:** We're only interested in the request handling, specifically looking at the ProcessRequest method of the default HttpHandler object. Any other areas are not covered here.
+
+In a standard, out-of-the-box ASP.NET MVC application, the default route handler is already configured to handle all HTTP requests. An overview of what happens here is as follows:
+
+* Get the current controller factory
+* Create an instance (using the controller factory) of the appropriate controller. The controller required is defined by the request.
+* If the controller has been created (i.e. it exists), use the controller to execute the request (process the action).
+* If the controller doesn't exist then an exception will be thrown here.
+* When finished, release the controller.
 
 ### Extending the default process
 
