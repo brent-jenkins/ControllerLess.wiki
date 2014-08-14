@@ -18,9 +18,9 @@ Simply set the defaultController (and optionally the defaultAction - the built-i
 
 The built-in generic view controller code is shown below (you can check the latest version at https://github.com/brentj73/ControllerLess). 
 
-An additional RouteData dictionary item called "x-action" is added during the processing of the request. This contains the originally requested view (action) as the original action is changed so that the request can be re-routed to the built-in generic view controller.
+Additional RouteData dictionary items called "x-controller" and "x-action" are added during the processing of the request. They contain the originally requested view (controller and action) as the original values are changed so that the request can be re-routed to the built-in generic view controller.
 
-Once the request has made it to the controller, the "x-action" RouteData value needs to be read to determine which view has been requested. ASP.NET MC area information is also handled at this point, if available.
+Once the request has made it to the controller, the "x-controller" and "x-action" RouteData values need to be read to determine which view has been requested. ASP.NET MVC area information is also handled at this point, if available.
 
 ```C#
 public class ControllerLessController : Controller
