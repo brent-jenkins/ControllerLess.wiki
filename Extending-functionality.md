@@ -28,7 +28,9 @@ public class ControllerLessController : Controller
     public ActionResult Index()
     {
         var action = RouteData.Values["x-action"].ToString();
-        RouteData.Values["action"] = action;
+	var controller = RouteData.Values["x-controller"].ToString();
+	RouteData.Values["action"] = action;
+	RouteData.Values["controller"] = controller;
         if (RouteData.Values["area"] != null)
         {
             RouteData.DataTokens["area"] = RouteData.Values["area"].ToString();
