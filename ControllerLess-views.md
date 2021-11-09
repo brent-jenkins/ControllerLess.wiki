@@ -14,4 +14,4 @@ For the following example, the project structure contains the following files an
 
 The requests for ~/Home/Index and ~/Home/About will be re-routed through the default view controller.
 
-[Next Page: ControllerLess actions](ControllerLess actions)
+[Next Page: ControllerLess actions](ControllerLess-actions)
