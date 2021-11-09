@@ -31,4 +31,4 @@ The request for ~/Home/About will be re-routed through the default view controll
 
 > In this example you could safely remove the Index method or even delete the entire HomeController.cs file as there is no logic contained in its methods.
 
-[Next Page: Configuring routes](Configuring routes)
+[Next Page: Configuring routes](Configuring-routes)
