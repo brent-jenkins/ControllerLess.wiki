@@ -58,4 +58,5 @@ public class CustomAreaRegistration : AreaRegistration
 	}
 }
 ```
-[How it works](How it works)
+
+[Next: How it works](https://github.com/BrentDotNet/ControllerLess/wiki/How-it-works)
