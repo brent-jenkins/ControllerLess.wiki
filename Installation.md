@@ -59,4 +59,4 @@ public class CustomAreaRegistration : AreaRegistration
 }
 ```
 
-[Next Page: How does it work?](How does it work%3F)
+[Next Page: How it works](How it works)
