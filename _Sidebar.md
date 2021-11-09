@@ -2,7 +2,7 @@
 
 1. [[Home]]
 2. [[Installation]]
-3. [[How does it work?]]
+3. [[How it works]]
 4. [[ControllerLess views]]
 5. [[ControllerLess actions]]
 6. [[Configuring routes]]
